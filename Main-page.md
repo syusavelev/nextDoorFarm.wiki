@@ -1,0 +1,2 @@
+These days more and more people try to maintain a healthy lifestyle, lots of people, living in the city, don't have an access to fresh products. 
+"NextDoor" application is going to get you off the processed food and provide you with fresh products.
